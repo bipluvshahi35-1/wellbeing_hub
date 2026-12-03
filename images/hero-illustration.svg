@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef8f5"/>
+      <stop offset="1" stop-color="#d5eae4"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe0d6"/>
+      <stop offset="1" stop-color="#a8d5c9"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ec9b9"/>
+      <stop offset="1" stop-color="#6fb6a4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="480" fill="url(#sky)"/>
+  <circle cx="512" cy="104" r="52" fill="#f7dcaa"/>
+
+  <path d="M0 300c70-42 130-40 196-14 60 24 104 20 156-4 62-30 130-26 288 26v172H0Z" fill="url(#hillFar)"/>
+  <path d="M0 356c86-30 148-18 214 6 54 20 112 14 168-10 66-28 150-16 258 20v108H0Z" fill="url(#hillNear)"/>
+
+  <!-- Community hub building -->
+  <g>
+    <rect x="182" y="236" width="220" height="128" rx="12" fill="#ffffff"/>
+    <rect x="182" y="236" width="220" height="16" rx="8" fill="#0d6a5c"/>
+    <rect x="200" y="272" width="34" height="34" rx="5" fill="#dcefe9"/>
+    <rect x="248" y="272" width="34" height="34" rx="5" fill="#dcefe9"/>
+    <rect x="342" y="272" width="34" height="34" rx="5" fill="#dcefe9"/>
+    <rect x="272" y="304" width="40" height="60" rx="4" fill="#0d6a5c"/>
+    <circle cx="306" cy="336" r="3" fill="#f7dcaa"/>
+    <rect x="256" y="252" width="76" height="12" rx="6" fill="#7fcdba"/>
+  </g>
+
+  <!-- People -->
+  <g>
+    <circle cx="132" cy="316" r="15" fill="#7a4b2a"/>
+    <path d="M132 334c-16 0-26 11-26 26v14h52v-14c0-15-10-26-26-26Z" fill="#0d6a5c"/>
+
+    <circle cx="452" cy="300" r="16" fill="#3d3226"/>
+    <path d="M452 320c-17 0-28 12-28 28v18h56v-18c0-16-11-28-28-28Z" fill="#c9752d"/>
+
+    <circle cx="502" cy="328" r="12" fill="#5b3a24"/>
+    <path d="M502 342c-13 0-21 9-21 21v11h42v-11c0-12-8-21-21-21Z" fill="#f2f6f4"/>
+  </g>
+
+  <!-- Birds -->
+  <g stroke="#0d6a5c" stroke-width="3" stroke-linecap="round" fill="none" opacity=".55">
+    <path d="M96 128c6-6 12-6 18 0 6-6 12-6 18 0"/>
+    <path d="M148 100c5-5 10-5 15 0 5-5 10-5 15 0"/>
+  </g>
+
+  <!-- Foreground path -->
+  <path d="M300 480c4-42 14-76 34-108h36c16 30 24 66 26 108Z" fill="#f2f6f4" opacity=".8"/>
+</svg>

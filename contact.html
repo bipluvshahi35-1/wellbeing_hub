@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact and support — Kelsbridge Community Wellbeing Hub</title>
+  <meta name="description" content="Contact Kelsbridge Community Wellbeing Hub by phone, email or contact form, and find urgent mental health and crisis support numbers.">
+  <meta name="theme-color" content="#24406b">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/events-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <p class="visually-hidden" aria-live="polite" data-live="polite"></p>
+  <p class="visually-hidden" aria-live="assertive" data-live="assertive"></p>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 64 64" fill="none" focusable="false">
+            <path d="M32 51S15.5 41.4 15.5 30.4A9.5 9.5 0 0 1 32 23.6a9.5 9.5 0 0 1 16.5 6.8C48.5 41.4 32 51 32 51Z" fill="#ffffff"/>
+            <path d="M32 44.5s-6.6-4.2-6.6-8.6a4.4 4.4 0 0 1 6.6-3.2 4.4 4.4 0 0 1 6.6 3.2c0 4.4-6.6 8.6-6.6 8.6Z" fill="#24406b"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Kelsbridge</span>
+          <span class="brand__sub">Community Wellbeing Hub</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="booking.html">Book a place</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn nav-cta" href="contact.html#support">Get support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <div class="page-head">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><span aria-current="page">Contact</span></li>
+          </ol>
+        </nav>
+        <h1>Talk to someone at the hub</h1>
+        <p class="lead">
+          You do not need to know which service you need, or have a reason that sounds serious
+          enough. Tell us what is going on and we will help you work out the next step.
+        </p>
+      </div>
+    </div>
+
+    <!-- Urgent support banner -------------------------------------------- -->
+    <div class="container" style="margin-top:1.5rem;">
+      <div class="notice notice--warn">
+        <span class="notice__title">If you need help right now</span>
+        Call <a href="tel:999">999</a> in an emergency, <a href="tel:111">NHS 111</a> for urgent
+        medical advice, or <a href="tel:116123">Samaritans on 116 123</a> at any time, day or night.
+        <a href="#support">See all urgent support options</a>.
+      </div>
+    </div>
+
+    <!-- Contact form + details -------------------------------------------- -->
+    <section class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="split" style="align-items:start;">
+
+          <div>
+            <h2 id="contact-title">Send us a message</h2>
+            <p class="lead">We reply within two working days. If it is urgent, please call instead.</p>
+
+            <form class="form" data-contact-form novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label class="label" for="contact-name">Your name <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" type="text" id="contact-name" name="name" autocomplete="name" required aria-describedby="contact-name-error">
+                  <p class="error" id="contact-name-error" aria-live="polite" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label class="label" for="contact-email">Email address <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" type="email" id="contact-email" name="email" autocomplete="email" inputmode="email" required aria-describedby="contact-email-error">
+                  <p class="error" id="contact-email-error" aria-live="polite" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label class="label" for="contact-phone">Phone number <span class="muted small">(optional)</span></label>
+                  <p class="hint" id="contact-phone-hint">If you would rather we called you.</p>
+                  <input class="input" type="tel" id="contact-phone" name="phone" autocomplete="tel" inputmode="tel" aria-describedby="contact-phone-hint contact-phone-error">
+                  <p class="error" id="contact-phone-error" aria-live="polite" hidden></p>
+                </div>
+
+                <div class="field">
+                  <label class="label" for="contact-topic">What is your message about? <span class="req" aria-hidden="true">*</span></label>
+                  <select class="select" id="contact-topic" name="topic" required aria-describedby="contact-topic-error">
+                    <option value="">Please choose</option>
+                    <option value="general">General enquiry</option>
+                    <option value="services">A specific service</option>
+                    <option value="events">Events and booking</option>
+                    <option value="access">Access or additional needs</option>
+                    <option value="volunteering">Volunteering</option>
+                    <option value="feedback">Feedback or a complaint</option>
+                  </select>
+                  <p class="error" id="contact-topic-error" aria-live="polite" hidden></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="label" for="contact-message">Your message <span class="req" aria-hidden="true">*</span></label>
+                <p class="hint" id="contact-message-hint">A sentence is fine. Please do not include sensitive medical details.</p>
+                <textarea class="textarea" id="contact-message" name="message" rows="6" required aria-describedby="contact-message-hint contact-message-error"></textarea>
+                <p class="error" id="contact-message-error" aria-live="polite" hidden></p>
+              </div>
+
+              <div class="field">
+                <label class="check" for="contact-consent">
+                  <input type="checkbox" id="contact-consent" name="consent" required aria-describedby="contact-consent-error">
+                  <span>I am happy for the hub to contact me about this enquiry. <span class="muted small">(Prototype form: nothing is stored or sent.)</span></span>
+                </label>
+                <p class="error" id="contact-consent-error" aria-live="polite" hidden></p>
+              </div>
+
+              <div class="cluster">
+                <button class="btn btn--lg" type="submit">Send message</button>
+                <span class="small muted">or call <a href="tel:01632960123">01632 960123</a></span>
+              </div>
+            </form>
+
+            <div class="card notice--success" data-contact-success tabindex="-1" hidden style="border-color:#b6ddc6;">
+              <h3>Message sent</h3>
+              <p>
+                Thank you, <strong data-success-name>friend</strong>. We have your message and will
+                reply within two working days. If you need to speak to someone sooner, call
+                <a href="tel:01632960123">01632 960123</a>.
+              </p>
+              <p class="small muted" style="margin-top:.5rem;">This is a prototype, so no message was actually sent.</p>
+            </div>
+          </div>
+
+          <!-- Details sidebar ------------------------------------------- -->
+          <aside aria-labelledby="details-title">
+            <div class="card">
+              <h2 id="details-title" style="font-size:1.25rem;">Visit, call or write</h2>
+              <ul class="footer-contact" style="list-style:none;padding:0;color:var(--ink-soft);">
+                <li><span>Kelsbridge Community Wellbeing Hub<br>28 Weaver Street, Kelsbridge, KB1 4AB</span></li>
+                <li><a href="tel:01632960123">01632 960123</a></li>
+                <li><a href="mailto:hello@kelsbridgehub.org.uk">hello@kelsbridgehub.org.uk</a></li>
+                <li><span>Monday to Friday, 9am–5pm<br>Saturday, 10am–1pm<br>Closed Sundays and bank holidays</span></li>
+              </ul>
+              <hr>
+              <h3 style="font-size:1.05rem;">Getting here</h3>
+              <ul class="small" style="padding-left:1.1rem;">
+                <li>Five minutes' walk from Kelsbridge bus station</li>
+                <li>Free parking, including two accessible bays</li>
+                <li>Step-free entrance on Weaver Street</li>
+                <li>Bicycle racks by the side door</li>
+              </ul>
+              <p class="small muted" style="margin-top:.75rem;">Need a familiarisation visit before you come? Ask us and we will arrange one.</p>
+            </div>
+
+            <div class="card" style="margin-top:1rem;">
+              <h3 style="font-size:1.05rem;">What happens next</h3>
+              <ol class="small" style="padding-left:1.1rem;color:var(--ink-soft);">
+                <li>We read your message the same working day.</li>
+                <li>Someone from the right team replies within two working days.</li>
+                <li>If you would rather talk, we can call you instead.</li>
+              </ol>
+              <p class="small muted" style="margin:0;">
+                We will never share your details with another organisation without asking you first.
+                Read our <a href="accessibility.html#privacy-notice">privacy notice</a>.
+              </p>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Urgent support ---------------------------------------------------- -->
+    <section class="section section--tint" id="support" aria-labelledby="support-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="support-title">Where to get help now</h2>
+          <p class="lead">
+            The hub is not an emergency service. If you or someone else is in immediate danger,
+            please contact one of these services first.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card card--warn">
+            <p class="badge badge--accent">Emergency</p>
+            <h3>Call 999</h3>
+            <p>If someone's life is at risk or they need an ambulance, police or fire service immediately.</p>
+            <div class="card__foot"><a class="btn btn--secondary" href="tel:999">Call 999</a></div>
+          </article>
+
+          <article class="card">
+            <p class="badge">Urgent medical</p>
+            <h3>Call NHS 111</h3>
+            <p>For urgent medical help when it is not a 999 emergency. Available 24 hours a day.</p>
+            <div class="card__foot"><a class="btn btn--secondary" href="tel:111">Call 111</a></div>
+          </article>
+
+          <article class="card">
+            <p class="badge">Mental health crisis</p>
+            <h3>Samaritans: 116 123</h3>
+            <p>Free to call, 24 hours a day, 365 days a year. You do not have to be suicidal to call.</p>
+            <div class="card__foot"><a class="btn btn--secondary" href="tel:116123">Call 116 123</a></div>
+          </article>
+
+          <article class="card">
+            <p class="badge">Text support</p>
+            <h3>Shout: text 85258</h3>
+            <p>Free, confidential text support for anyone in crisis, any time.</p>
+            <div class="card__foot"><a class="btn btn--secondary" href="sms:85258">Text 85258</a></div>
+          </article>
+
+          <article class="card">
+            <p class="badge">Domestic abuse</p>
+            <h3>Refuge: 0808 2000 247</h3>
+            <p>Free 24-hour national domestic abuse helpline, run by Refuge.</p>
+            <div class="card__foot"><a class="btn btn--secondary" href="tel:08082000247">Call 0808 2000 247</a></div>
+          </article>
+
+          <article class="card">
+            <p class="badge">Older people</p>
+            <h3>Age UK: 0800 678 1602</h3>
+            <p>Free advice for older people and their carers, 8am–7pm every day.</p>
+            <div class="card__foot"><a class="btn btn--secondary" href="tel:08006781602">Call 0800 678 1602</a></div>
+          </article>
+        </div>
+
+        <div class="notice notice--info" style="margin-top:1.5rem;">
+          <span class="notice__title">During hub opening hours</span>
+          If you are already known to one of our services and need to speak to someone urgently,
+          call <a href="tel:01632960123">01632 960123</a> and ask for the duty worker.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 64 64" fill="none" focusable="false">
+              <path d="M32 51S15.5 41.4 15.5 30.4A9.5 9.5 0 0 1 32 23.6a9.5 9.5 0 0 1 16.5 6.8C48.5 41.4 32 51 32 51Z" fill="#24406b"/>
+              <path d="M32 44.5s-6.6-4.2-6.6-8.6a4.4 4.4 0 0 1 6.6-3.2 4.4 4.4 0 0 1 6.6 3.2c0 4.4-6.6 8.6-6.6 8.6Z" fill="#ffffff"/>
+            </svg>
+          </span>
+          Kelsbridge Community Wellbeing Hub
+        </p>
+        <p>A partnership between Kelsbridge District Council and local health, voluntary and community organisations.</p>
+        <p class="small" style="margin-top:.75rem;">Prototype created for the 505IT HCI and Web Development assessment. Kelsbridge is a fictional place and the contact details are illustrative.</p>
+      </div>
+
+      <div>
+        <h2>Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Service directory</a></li>
+          <li><a href="events.html">Events calendar</a></li>
+          <li><a href="booking.html">Book a place</a></li>
+          <li><a href="news.html">News and stories</a></li>
+          <li><a href="contact.html">Contact and support</a></li>
+          <li><a href="accessibility.html">Accessibility statement</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Get in touch</h2>
+        <ul class="footer-contact">
+          <li><span>28 Weaver Street, Kelsbridge, KB1 4AB</span></li>
+          <li><a href="tel:01632960123">01632 960123</a></li>
+          <li><a href="mailto:hello@kelsbridgehub.org.uk">hello@kelsbridgehub.org.uk</a></li>
+          <li><span>Monday to Friday, 9am–5pm<br>Saturday, 10am–1pm</span></li>
+        </ul>
+        <p class="small" style="margin-top:1rem;">
+          In an emergency call <a href="tel:999">999</a>. For urgent medical help that is not an emergency, call <a href="tel:111">111</a>.
+        </p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> Kelsbridge Community Wellbeing Hub. </p>
+      <p><a href="accessibility.html">Accessibility</a> · <a href="accessibility.html#privacy-notice">Privacy notice</a> · <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
