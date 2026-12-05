@@ -97,6 +97,7 @@
 
               <fieldset aria-describedby="event-error">
                 <legend>Choose one event</legend>
+                <p class="hint">Tap or click the event you want. It will be marked <strong>Selected</strong>, then press Continue.</p>
                 <div class="radio-cards" data-event-options></div>
               </fieldset>
 
@@ -151,7 +152,8 @@
 
                 <div class="field">
                   <label class="label" for="booking-places">How many places? <span class="req" aria-hidden="true">*</span></label>
-                  <select class="select" id="booking-places" name="places" required aria-describedby="booking-places-error">
+                  <p class="hint" id="booking-places-hint">Include yourself. For example, choose 2 places if you are bringing one other person.</p>
+                  <select class="select" id="booking-places" name="places" required aria-describedby="booking-places-hint booking-places-error">
                     <option value="">Please choose</option>
                     <option value="1">1 place</option>
                     <option value="2">2 places</option>

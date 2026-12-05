@@ -1201,6 +1201,9 @@ legend {
 
 .radio-card__meta { display: block; color: var(--muted); font-size: .88rem; margin-top: .15rem; }
 
+.radio-card__badge { display: none; margin-top: .4rem; }
+.radio-card:has(input:checked) .radio-card__badge { display: inline-block; }
+
 
 /* 15. Multi-step booking wizard
    ========================================================================== */
@@ -1339,7 +1342,7 @@ legend {
   border: 2px dashed var(--border-strong);
   border-radius: var(--radius-sm);
   font-family: "Consolas", "SF Mono", monospace;
-  font-size: 1.1rem;
+  font-size: 1.6rem;
   font-weight: 700;
   letter-spacing: .08em;
   color: var(--primary-deep);

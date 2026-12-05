@@ -329,8 +329,15 @@
           HUB.formatTimeRange(event.start, event.end) + " · " +
           event.venue + " · " + event.places + " places";
 
+        // Visual reassurance only: the radio already announces its checked state
+        var badge = document.createElement("span");
+        badge.className = "badge radio-card__badge";
+        badge.setAttribute("aria-hidden", "true");
+        badge.textContent = "Selected";
+
         text.appendChild(title);
         text.appendChild(meta);
+        text.appendChild(badge);
 
         label.appendChild(input);
         label.appendChild(text);

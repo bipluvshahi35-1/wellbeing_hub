@@ -21,5 +21,8 @@ Most council websites are trustworthy but plain, and most charity websites are f
 - A contact page with urgent helplines (999, NHS 111, Samaritans, Shout, Refuge, Age UK)
 - An accessibility statement, because a public service should say how accessible it is
 
+# Who it is for
+The main users are older people, parents, people with low literacy or low digital confidence, and people who use assistive technology. I turned these into three personas: George (70), Maya (32) and Lucas (20). See [phase4](../phase4/README.md).
+
 # Conclusion
 I made the town fictional (Kelsbridge) so I could design the hub freely without copying a real council. I chose a council and partners setup because it makes the site feel trustworthy, and it explains why everything is free and open to everyone without a GP referral.
