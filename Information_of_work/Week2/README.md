@@ -19,7 +19,7 @@ A GOV.UK-style page with six category tabs, a text list of services under the op
 ### Option C: guided hybrid
 ![Option C wireframe](option-c-wireframe.png)
 
-A mix of A and B. It keeps the service cards and warmth from A and the plain text and clear structure from B, then adds what both were missing: a "Get support" button in the header, opening times next to the headline, quick links (Find a service, See events, Book a place, Get support now), a calendar beside the event list, and a 3-step booking form instead of one long one. On a phone, a Menu button, filter chips and accordions keep each screen short.
+A mix of A and B. It keeps the service cards and warmth from A and the plain text and clear structure from B, then adds what both were missing: a "Get support" button in the header, opening times next to the headline, quick links (Find a service, Events, Book a place), a calendar beside the event list, and a 3-step booking form instead of one long one. On a phone, a Menu button and accordions keep each screen short.
 
 ## What I chose and why
 I scored all three from 1 (worst) to 5 (best):
@@ -35,4 +35,4 @@ I scored all three from 1 (worst) to 5 (best):
 | Build complexity (higher = simpler) | 4 | 5 | 3 |
 | Total | 26/35 | 21/35 | 33/35 |
 
-I chose Option C. It scored 33 out of 35 and was the best for people who aren't confident online, like George, because the accordions and the 3-step form show only a little at a time. Its only low score was build complexity, and that affects me as the developer, not the people using the site. The built site follows this wireframe closely.
+I chose Option C. It scored 33 out of 35 and was the best for people who aren't confident online, like George, because the accordions and the 3-step form show only a little at a time. Its only low score was build complexity, and that affects me as the developer, not the people using the site. The built site follows this sketch closely. The only big addition is the "Get support now" quick link on the home page, added after testing (see [Week 5](../Week5/README.md)).
